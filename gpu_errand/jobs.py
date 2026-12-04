@@ -51,7 +51,7 @@ RECIPES_DIR = Path(__file__).resolve().parent / "recipes"
 MAX_UNITS = 20
 RESULTS_PREFIX = "errand-results/"
 WHERE = ("here", "colab")
-GPUS = ("L4", "T4", "A100")
+GPUS = ("L4", "T4", "A100", "H100")
 # What a shell or godot-capture job may ask for: a GPU, or "CPU" for a runtime
 # with no accelerator. A CPU runtime costs a small fraction of a GPU's units an
 # hour, so work that never touches the GPU (tests, headless sims, benches)
