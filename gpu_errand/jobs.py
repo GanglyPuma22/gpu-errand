@@ -48,7 +48,7 @@ JOB_TYPES = {
     },
 }
 RECIPES_DIR = Path(__file__).resolve().parent / "recipes"
-MAX_UNITS = 20
+MAX_UNITS = 60
 RESULTS_PREFIX = "errand-results/"
 WHERE = ("here", "colab")
 GPUS = ("L4", "T4", "A100", "H100")
