@@ -38,7 +38,7 @@ class JobTests(unittest.TestCase):
             "ref": ("../main", "ref must be"),
             "command": ("a\nb", "command must be one line"),
             "where": ("laptop", "where must be"),
-            "gpu": ("H100", "gpu must be"),
+            "gpu": ("V100", "gpu must be"),
             "max_minutes": (0, "max_minutes"),
             "results_max_mb": (10_000, "results_max_mb"),
         }
